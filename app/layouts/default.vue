@@ -1,0 +1,29 @@
+<script setup lang="ts">
+import AppFooter from '~/components/AppFooter.vue';
+import AppHeader from '~/components/AppHeader.vue';
+
+</script>
+
+<template>
+  <div class="layout">
+    <AppHeader /> 
+
+    <main class="layout__content">
+      <slot />
+    </main>
+
+    <AppFooter />
+  </div>
+</template>
+
+<style lang="scss">
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  &__content {
+    flex: 1 0 auto;
+  }
+}
+</style>
